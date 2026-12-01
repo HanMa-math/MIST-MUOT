@@ -1,0 +1,7 @@
+which,norm_time,time_tag,source,file,n_cells
+T,0.0,0,initial snapshot copied directly,pred_T_t0.npz,986
+I,0.0,0,initial snapshot copied directly,pred_I_t0.npz,145
+T,0.09655172377824783,0p0965517238,one-step prediction from tau=0.00000000,pred_T_t0p0965517238.npz,986
+I,0.09655172377824783,0p0965517238,one-step prediction from tau=0.00000000,pred_I_t0p0965517238.npz,145
+T,0.9172413945198059,0p9172413945,one-step prediction from tau=0.09655172,pred_T_t0p9172413945.npz,745
+I,0.9172413945198059,0p9172413945,one-step prediction from tau=0.09655172,pred_I_t0p9172413945.npz,169

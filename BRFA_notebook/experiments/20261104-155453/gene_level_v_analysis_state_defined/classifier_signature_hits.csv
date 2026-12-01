@@ -1,0 +1,10 @@
+signature,gene
+invasive_stress,FOS
+invasive_stress,SERPINE1
+melanoma_resistant_regrowth,MITF
+melanoma_resistant_regrowth,SOX10
+melanoma_resistant_regrowth,DCT
+melanoma_resistant_regrowth,TYR
+melanoma_resistant_regrowth,MLANA
+melanoma_resistant_regrowth,PMEL
+melanoma_resistant_regrowth,BRAF

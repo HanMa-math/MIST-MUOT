@@ -1,0 +1,11 @@
+which,norm_time,time_tag,source,file,n_cells
+T,0.0751,0p0751,initial snapshot,pred_T_t0p0751.npz,2063
+I,0.0751,0p0751,initial snapshot,pred_I_t0p0751.npz,1670
+T,0.1681,0p1681,one-step from tau=0.07510000,pred_T_t0p1681.npz,2063
+I,0.1681,0p1681,one-step from tau=0.07510000,pred_I_t0p1681.npz,1670
+T,0.3469,0p3469,one-step from tau=0.16810000,pred_T_t0p3469.npz,2392
+I,0.3469,0p3469,one-step from tau=0.16810000,pred_I_t0p3469.npz,1182
+T,0.4362,0p4362,one-step from tau=0.34690000,pred_T_t0p4362.npz,1973
+I,0.4362,0p4362,one-step from tau=0.34690000,pred_I_t0p4362.npz,1018
+T,0.8872,0p8872,one-step from tau=0.43620000,pred_T_t0p8872.npz,2266
+I,0.8872,0p8872,one-step from tau=0.43620000,pred_I_t0p8872.npz,718

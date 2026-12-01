@@ -1,0 +1,13 @@
+which,norm_time,raw_time,source,file,n_cells
+T,0.0,0.0,existing prediction,pred_T_t0.npz,2400
+I,0.0,0.0,existing prediction,pred_I_t0.npz,1800
+T,0.16666666666666666,0.5,existing one-step prediction from tau=0.0000000000,pred_T_t0p1666666667.npz,2400
+I,0.16666666666666666,0.5,existing one-step prediction from tau=0.0000000000,pred_I_t0p1666666667.npz,1800
+T,0.3333333333333333,1.0,existing one-step prediction from tau=0.1666666667,pred_T_t0p3333333333.npz,2526
+I,0.3333333333333333,1.0,existing one-step prediction from tau=0.1666666667,pred_I_t0p3333333333.npz,1766
+T,0.5,1.5,existing one-step prediction from tau=0.3333333333,pred_T_t0p5.npz,2631
+I,0.5,1.5,existing one-step prediction from tau=0.3333333333,pred_I_t0p5.npz,1739
+T,0.6666666666666666,2.0,existing one-step prediction from tau=0.5000000000,pred_T_t0p6666666667.npz,2717
+I,0.6666666666666666,2.0,existing one-step prediction from tau=0.5000000000,pred_I_t0p6666666667.npz,1756
+T,0.8333333333333334,2.5,existing one-step prediction from tau=0.6666666667,pred_T_t0p8333333333.npz,2729
+I,0.8333333333333334,2.5,existing one-step prediction from tau=0.6666666667,pred_I_t0p8333333333.npz,1788

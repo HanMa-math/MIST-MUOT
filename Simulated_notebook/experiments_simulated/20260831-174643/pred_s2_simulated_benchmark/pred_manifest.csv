@@ -1,0 +1,13 @@
+which,raw_time,norm_time,source,file,n_cells
+T,0.0,0.0,initial snapshot,pred_T_t0.npz,2400
+I,0.0,0.0,initial snapshot,pred_I_t0.npz,1800
+T,0.5,0.16666666666666666,one-step from raw t=0 (tau=0.00000000),pred_T_t0p1666666667.npz,2400
+I,0.5,0.16666666666666666,one-step from raw t=0 (tau=0.00000000),pred_I_t0p1666666667.npz,1800
+T,1.0,0.3333333333333333,one-step from raw t=0.5 (tau=0.16666667),pred_T_t0p3333333333.npz,2526
+I,1.0,0.3333333333333333,one-step from raw t=0.5 (tau=0.16666667),pred_I_t0p3333333333.npz,1766
+T,1.5,0.5,one-step from raw t=1 (tau=0.33333333),pred_T_t0p5.npz,2631
+I,1.5,0.5,one-step from raw t=1 (tau=0.33333333),pred_I_t0p5.npz,1739
+T,2.0,0.6666666666666666,one-step from raw t=1.5 (tau=0.50000000),pred_T_t0p6666666667.npz,2717
+I,2.0,0.6666666666666666,one-step from raw t=1.5 (tau=0.50000000),pred_I_t0p6666666667.npz,1756
+T,2.5,0.8333333333333334,one-step from raw t=2 (tau=0.66666667),pred_T_t0p8333333333.npz,2729
+I,2.5,0.8333333333333334,one-step from raw t=2 (tau=0.66666667),pred_I_t0p8333333333.npz,1788

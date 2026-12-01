@@ -1,0 +1,8 @@
+time,is_training_snapshot,rotation_deg,translation_x,translation_y,ground_truth_file,model_input_file
+0.0,True,0.0,0.0,0.0,tumor_immune_first_quadrant_synthetic_v7_split/ground_truth_snapshots/snapshot_t0p00.csv,tumor_immune_first_quadrant_synthetic_v7_split/model_input/cells_t0.csv
+0.5,True,8.0,0.0,0.0,tumor_immune_first_quadrant_synthetic_v7_split/ground_truth_snapshots/snapshot_t0p50.csv,tumor_immune_first_quadrant_synthetic_v7_split/model_input/cells_t1.csv
+1.0,True,16.0,0.0,0.0,tumor_immune_first_quadrant_synthetic_v7_split/ground_truth_snapshots/snapshot_t1p00.csv,tumor_immune_first_quadrant_synthetic_v7_split/model_input/cells_t2.csv
+1.5,True,24.0,0.0,0.0,tumor_immune_first_quadrant_synthetic_v7_split/ground_truth_snapshots/snapshot_t1p50.csv,tumor_immune_first_quadrant_synthetic_v7_split/model_input/cells_t3.csv
+2.0,True,32.0,0.0,0.0,tumor_immune_first_quadrant_synthetic_v7_split/ground_truth_snapshots/snapshot_t2p00.csv,tumor_immune_first_quadrant_synthetic_v7_split/model_input/cells_t4.csv
+2.5,True,40.0,0.0,0.0,tumor_immune_first_quadrant_synthetic_v7_split/ground_truth_snapshots/snapshot_t2p50.csv,tumor_immune_first_quadrant_synthetic_v7_split/model_input/cells_t5.csv
+3.0,False,48.0,0.0,0.0,tumor_immune_first_quadrant_synthetic_v7_split/ground_truth_snapshots/snapshot_t3p00.csv,
